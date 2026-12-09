@@ -76,3 +76,21 @@ python sql_agent.py
 - **Query validation** — `EXPLAIN` before executing to catch full-table scans
 - **Conversation memory** — multi-turn follow-up questions ("and what about last month?")
 - **Visualization** — agent generates matplotlib/plotly code alongside the SQL answer
+
+## Exemplos de Uso
+
+### Instalação
+```bash
+uv venv && uv pip install -r requirements.txt
+```
+
+### Executar
+```bash
+# veja o README ou os arquivos principais do projeto
+```
+
+### Benchmark
+<!-- TODO: adicionar métricas de desempenho -->
+
+### Caso Real
+<!-- TODO: adicionar caso real de aplicação -->
